@@ -1,5 +1,5 @@
 // WORDLE// — the daily five-letter word game for Übersicht, same 230 × 314 panel as NOTE//PAD.
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/wordle-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/wordle-widget).
 // No backend. Word lists: the original Wordle lists (2 315 answers + 10 657 extra allowed guesses, MIT, npm "wordle-words").
 // State + stats: ~/Library/Application Support/STUDYTERM/wordle.json
 //
