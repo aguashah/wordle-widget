@@ -1,5 +1,7 @@
 # W WORDLE// — the daily word game
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=wordle)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 Guess the five-letter word in six tries, right on your desktop. One word per day, plus a new random word whenever you want. No backend: the game, both word lists and your stats live in one widget file.
